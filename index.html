@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+
+    <script src="https://kit.fontawesome.com/f1f723bf20.js" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <title>.Cafe</title>
+    <link rel="icon" type="image/x-icon" href="photos/4.jpg">
+
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#6d4c41">
+
+</head>
+<body>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <div class="navbar-fixed">
+        <nav class="nav-extended" style="background-color: rgba(255, 255, 255);">
+            <div class="nav-wrapper">
+                <div class="container">
+                    <a href="#shop" class="brand-logo hide-on-small-only"
+                       style="color: #6d4c41; font-weight: bold;">.Cafe</a>
+                    <a href="#shop" class="brand-logo hide-on-med-and-up center-logo">
+                        <i class="fa-solid fa-mug-hot" style="color: #6d4c41"></i>
+                    </a>
+                    <a href="#" data-target="mobile-demo" class="sidenav-trigger"
+                       style="position: absolute; left: 15px; top: 50%; transform: translateY(-50%); color: #6d4c41">
+                        <i class="fa-solid fa-bars"></i>
+                    </a>
+                    <ul id="nav-mobile" class="right hide-on-med-and-down">
+                        <li class="tab">
+                            <a href="#shop" class="nav-link active"><b>Shop</b></a>
+                        </li>
+                        <li class="tab"><a href="#offers" class="nav-link"><b>Offers</b></a></li>
+                        <li class="tab"><a href="#learn" class="nav-link"><b>Learn</b></a></li>
+                        <li class="tab"><a href="#our-cafe" class="nav-link"><b>About Us</b></a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <ul class="sidenav brown lighten-4 white-text" id="mobile-demo">
+        <div class="avc brown lighten-2" style="padding: 10px;">
+            <div class="container">
+                <h5><b><i class="fa-solid fa-mug-hot" style="color: #6d4c41; margin-right: 8px;"></i>SIRAJ Project </b></h5>
+            </div>
+        </div>
+        <li class="tab">
+            <a href="#shop" class="nav-link active"> <i class="fa-solid fa-bag-shopping" style="color: #6d4c41;margin-right: 8px;"></i><b class="white-text">Shop</b></a>
+        </li>
+        <li class="tab"><a href="#offers" class="nav-link"> <i class="fa-solid fa-tag" style="color: #6d4c41;margin-right: 8px;"></i> <b class="white-text">Offers</b></a></li>
+        <li class="tab"><a href="#learn" class="nav-link"> <i class="fa-solid fa-lightbulb" style="color: #6d4c41;margin-right: 8px;"></i><b class="white-text">Learn</b></a></li>
+        <li class="tab"><a href="#our-cafe" class="nav-link"> <i class="fa-solid fa-circle-info" style="color: #6d4c41;margin-right: 8px;"></i><b class="white-text">About Us</b></a></li>
+    </ul>
+
+    <main>
+        <div id="shop" class="row"
+             style="background: url('photos/1.jpg') no-repeat center center; background-size: cover; min-height: 540px; margin-bottom: -5px;">
+            <div class="col s12 m8">
+                <br><br><br><br><br>
+                <h2 style="font-family: 'Georgia', serif; font-size: 40px; font-weight: bold; color: #633425; margin-bottom: 15px;">
+                    Robust, rich coffee, everyday
+                </h2>
+                <h5 style="font-family: 'Arial', sans-serif; font-size: 18px; font-weight: 400; color: #ffffff; margin-bottom: 20px;">
+                    Great for beginners, get our French Press at <br>
+                    Flat 50% off when you buy a coffee pouch.
+                </h5>
+                <button style="background-color: #6d4c41; color: white; font-size: 16px; font-weight: bold;
+                               border: none; border-radius: 5px; padding: 10px 20px; cursor: pointer;">
+                    Learn More
+                </button>
+            </div>
+            <div class="col s12 m4"></div>
+        </div>
+
+        <div id="offers" class="row white">
+            <br>
+            <div class="container">
+                <div class="row">
+                    <div class="col s12 m3">
+                        <div style="display:flex; flex-direction:column; align-items:center; text-align:center;">
+                            <img src="photos/d.jpg" alt="Coffee Image"
+                                 style="max-height:80px; border-radius:50%; margin-bottom:8px;">
+                            <h6 style="margin:0;"><b>Espresso</b><br>Ground Coffee</h6>
+                        </div>
+                    </div>
+                    <div class="col s12 m3">
+                        <div style="display:flex; flex-direction:column; align-items:center; text-align:center;">
+                            <img src="photos/a.jpg" alt="Coffee Image"
+                                 style="max-height:80px; border-radius:50%; margin-bottom:8px;">
+                            <h6 style="margin:0;"><b>Latte</b><br> Milky Drinks</h6>
+                        </div>
+                    </div>
+                    <div class="col s12 m3">
+                        <div style="display:flex; flex-direction:column; align-items:center; text-align:center;">
+                            <img src="photos/b.jpg" alt="Coffee Image"
+                                 style="max-height:80px; border-radius:50%; margin-bottom:8px;">
+                            <h6 style="margin:0;"><b>Chocolate</b><br>Hot & Cold Drinks</h6>
+                        </div>
+                    </div>
+                    <div class="col s12 m3">
+                        <div style="display:flex; flex-direction:column; align-items:center; text-align:center;">
+                            <img src="photos/c.jpg" alt="Coffee Image"
+                                 style="max-height:80px; border-radius:50%; margin-bottom:8px;">
+                            <h6 style="margin:0;"><b>Refreshers</b><br>Cold Drinks</h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <br>
+        <div id="learn" class="row">
+            <div class="col s1"></div>
+            <div class="col s7" style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #4e342e;">
+                <h3 style="font-size: 3.2rem; font-weight: bold; color: #db7500; margin-bottom: 15px;">
+                    <br>What’s new in .Café?
+                </h3>
+                <p style="font-size: 1rem; color: #ffffff; margin-bottom: 20px;">
+                    Let’s start brewing! <br>
+                    Check beginner-friendly products to get started
+                </p>
+                <button style="background-color: #6d4c41; color: #fff; font-size: 1rem;
+                               padding: 10px 18px; border: none; border-radius: 6px; cursor: pointer;">
+                    Learn More
+                </button>
+            </div>
+            <div class="col s3"
+                 style="background: url('photos/5.jpg') no-repeat center center; background-size: cover; min-height: 300px;">
+            </div>
+        </div>
+
+        <div id="our-cafe" class="row">
+            <div class="col s12"
+                 style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #4e342e; text-align: center; padding: 40px 20px;">
+                <h3 style="font-size: 2.2rem; font-weight: bold; color: #ffffff; margin-bottom: 15px;">
+                    OUR CAFE
+                </h3>
+                <div class="container">
+                    <p style="font-size: 1.1rem; line-height: 1.6; color: #ffffff; margin-bottom: 20px;">
+                        Find .Café Store near you to experience finest coffee selections,
+                        live roasting spaces and cafes that are designed to give calming coffee estate banglow experience.
+                    </p>
+                </div>
+                <div class="col s12">
+                    <div class="container white-text">
+                        <div class="col s12 m6">
+                            <h6>Contact Us:</h6>
+                            <a href="#" class="brand-logo">
+                                <i class="fa-solid fa-phone" style="color: #ffffff"></i>
+                            </a> 0999 999 9999
+                            <br>
+                            <a href="#" class="brand-logo">
+                                <i class="fa-solid fa-envelope" style="color: #ffffff"></i>
+                            </a> .cafe@uas.com
+                        </div>
+                        <div class="col s12 m6">
+                            <h6>Follow Us:</h6>
+                            <a href="#" class="brand-logo">
+                                <i class="fa-brands fa-facebook" style="color: #ffffff"></i>
+                            </a> .Cafe
+                            <br>
+                            <a href="#" class="brand-logo">
+                                <i class="fa-brands fa-instagram" style="color: #ffffff"></i>
+                            </a> .Cafe
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="subscribe" class="row">
+            <div class="col s1"></div>
+            <div class="col s10"
+                 style="background: rgba(209, 162, 91, 0.3); border-radius: 15px;
+                        backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+                        box-shadow: 0 4px 15px rgba(0,0,0,0.2); padding: 40px 10px;">
+                <div class="col s12" style="color: #ffffff; text-align: center;">
+                    <h3 style="font-family: Georgia, serif; font-size: 2.5rem; font-weight: bold;
+                               margin-top: -13px; margin-bottom: -10px;">
+                        SUBSCRIBE TO OUR NEWSLETTER
+                    </h3>
+                    <p style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                              font-size: 0.9rem; line-height: 1.6; margin-bottom: 19px;">
+                        Sign up to receive a 10% off voucher for your first order.
+                        Get exclusive first access to our new coffee launches.<br>
+                    </p>
+                    <div style="display: flex; justify-content: center; margin-top: 20px;">
+                        <input type="email" placeholder="Enter your email"
+                               style="height: 45px; width: 350px; font-size: 1rem; padding: 0 15px;
+                                      border: 1px solid #ccc; border-radius: 6px 0 0 6px;
+                                      outline: none; box-sizing: border-box;">
+                        <button style="height: 45px; display: flex; align-items: center; justify-content: center;
+                                       background-color: #6d4c41; color: #fff; font-size: 1rem; padding: 0 20px;
+                                       border: 1px solid #6d4c41; border-radius: 0 6px 6px 0;
+                                       cursor: pointer; transition: background 0.3s; box-sizing: border-box;">
+                            Subscribe
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="col s1"></div>
+        </div>
+
+        <footer style="background-color: rgba(255, 255, 255, 0.7); backdrop-filter: blur(7px);
+                       -webkit-backdrop-filter: blur(7px); box-shadow: none; margin: 0;
+                       padding: 2px 0; text-align: center;">
+            <span style="font-size: 12px; color: black; opacity: 0.7;">© 2025 .Café</span>
+        </footer>
+    </main>
+
+<script>
+    document.querySelectorAll("#nav-mobile .nav-link").forEach(link => {
+        link.addEventListener("click", function() {
+            document.querySelectorAll("#nav-mobile .nav-link").forEach(nav => {
+                nav.classList.remove("active");
+            });
+            this.classList.add("active");
+        });
+    });
+
+    function setActiveOnScroll() {
+        const sections = document.querySelectorAll("main > div[id]");
+        const scrollY = window.pageYOffset;
+
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop - 80; 
+            const sectionHeight = section.offsetHeight;
+            const sectionId = section.getAttribute("id");
+
+            if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+                document.querySelectorAll("#nav-mobile .nav-link").forEach(nav => {
+                    nav.classList.remove("active");
+                });
+                const activeLink = document.querySelector(`#nav-mobile .nav-link[href="#${sectionId}"]`);
+                if (activeLink) activeLink.classList.add("active");
+            }
+        });
+    }
+
+    window.addEventListener("scroll", setActiveOnScroll);
+
+    function adjustLayout() {
+        document.querySelectorAll(".row > .col > div").forEach(div => {
+            if (window.innerWidth <= 600) {
+                div.style.flexDirection = "row";
+                div.style.textAlign = "left";
+                if (div.querySelector("h6")) {
+                    div.querySelector("h6").style.margin = "0 0 10px 10px";
+                }
+            } else {
+                div.style.flexDirection = "column";
+                div.style.textAlign = "center";
+                if (div.querySelector("h6")) {
+                    div.querySelector("h6").style.margin = "10px 0 0 0";
+                }
+            }
+        });
+    }
+    window.addEventListener("resize", adjustLayout);
+    window.addEventListener("load", adjustLayout);
+
+    document.addEventListener('DOMContentLoaded', function() {
+        var elems = document.querySelectorAll('.sidenav');
+        var instances = M.Sidenav.init(elems);
+
+        // close sidenav when clicking a nav-link inside it
+        document.querySelectorAll("#mobile-demo .nav-link").forEach(link => {
+            link.addEventListener("click", function() {
+                var sidenavInstance = M.Sidenav.getInstance(document.querySelector("#mobile-demo"));
+                if (sidenavInstance) sidenavInstance.close();
+            });
+        });
+    });
+
+    if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.register("service-worker.js")
+            .then(() => console.log("Service Worker registered"))
+            .catch(err => console.log("SW registration failed:", err));
+    }
+</script>
+
+
+
+
+</body>
+</html>
